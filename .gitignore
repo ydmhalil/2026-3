@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Models (Large files)
+models/
+*.onnx
+*.zip
+
+# Logs
+logs/
+*.log
+
+# Temp
+temp_speech.wav
+
+# IDE
+.vscode/
+.idea/
